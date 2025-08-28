@@ -1,0 +1,597 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		3D41AA7E2E1D9E270045A2C0 /* eVilla_cornicApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3D41AA7D2E1D9E270045A2C0 /* eVilla_cornicApp.swift */; };
+		3D41AA822E1D9E290045A2C0 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 3D41AA812E1D9E290045A2C0 /* Assets.xcassets */; };
+		3D41AA852E1D9E290045A2C0 /* Preview Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 3D41AA842E1D9E290045A2C0 /* Preview Assets.xcassets */; };
+		3D41AA8F2E1D9E290045A2C0 /* eVilla_cornicTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3D41AA8E2E1D9E290045A2C0 /* eVilla_cornicTests.swift */; };
+		3D41AA992E1D9E290045A2C0 /* eVilla_cornicUITests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3D41AA982E1D9E290045A2C0 /* eVilla_cornicUITests.swift */; };
+		3D41AA9B2E1D9E290045A2C0 /* eVilla_cornicUITestsLaunchTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3D41AA9A2E1D9E290045A2C0 /* eVilla_cornicUITestsLaunchTests.swift */; };
+		3D41AAA82E1D9E980045A2C0 /* WelcomeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3D41AAA72E1D9E980045A2C0 /* WelcomeView.swift */; };
+		3D41AAAA2E1D9EBA0045A2C0 /* HomeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3D41AAA92E1D9EBA0045A2C0 /* HomeView.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		3D41AA8B2E1D9E290045A2C0 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 3D41AA722E1D9E270045A2C0 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 3D41AA792E1D9E270045A2C0;
+			remoteInfo = eVilla_cornic;
+		};
+		3D41AA952E1D9E290045A2C0 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 3D41AA722E1D9E270045A2C0 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 3D41AA792E1D9E270045A2C0;
+			remoteInfo = eVilla_cornic;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		3D41AA7A2E1D9E270045A2C0 /* eVilla_cornic.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = eVilla_cornic.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		3D41AA7D2E1D9E270045A2C0 /* eVilla_cornicApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = eVilla_cornicApp.swift; sourceTree = "<group>"; };
+		3D41AA812E1D9E290045A2C0 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		3D41AA842E1D9E290045A2C0 /* Preview Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = "Preview Assets.xcassets"; sourceTree = "<group>"; };
+		3D41AA8A2E1D9E290045A2C0 /* eVilla_cornicTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = eVilla_cornicTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		3D41AA8E2E1D9E290045A2C0 /* eVilla_cornicTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = eVilla_cornicTests.swift; sourceTree = "<group>"; };
+		3D41AA942E1D9E290045A2C0 /* eVilla_cornicUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = eVilla_cornicUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		3D41AA982E1D9E290045A2C0 /* eVilla_cornicUITests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = eVilla_cornicUITests.swift; sourceTree = "<group>"; };
+		3D41AA9A2E1D9E290045A2C0 /* eVilla_cornicUITestsLaunchTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = eVilla_cornicUITestsLaunchTests.swift; sourceTree = "<group>"; };
+		3D41AAA72E1D9E980045A2C0 /* WelcomeView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WelcomeView.swift; sourceTree = "<group>"; };
+		3D41AAA92E1D9EBA0045A2C0 /* HomeView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HomeView.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		3D41AA772E1D9E270045A2C0 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		3D41AA872E1D9E290045A2C0 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		3D41AA912E1D9E290045A2C0 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		3D41AA712E1D9E270045A2C0 = {
+			isa = PBXGroup;
+			children = (
+				3D41AA7C2E1D9E270045A2C0 /* eVilla_cornic */,
+				3D41AA8D2E1D9E290045A2C0 /* eVilla_cornicTests */,
+				3D41AA972E1D9E290045A2C0 /* eVilla_cornicUITests */,
+				3D41AA7B2E1D9E270045A2C0 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		3D41AA7B2E1D9E270045A2C0 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				3D41AA7A2E1D9E270045A2C0 /* eVilla_cornic.app */,
+				3D41AA8A2E1D9E290045A2C0 /* eVilla_cornicTests.xctest */,
+				3D41AA942E1D9E290045A2C0 /* eVilla_cornicUITests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		3D41AA7C2E1D9E270045A2C0 /* eVilla_cornic */ = {
+			isa = PBXGroup;
+			children = (
+				3D41AA7D2E1D9E270045A2C0 /* eVilla_cornicApp.swift */,
+				3D41AAA72E1D9E980045A2C0 /* WelcomeView.swift */,
+				3D41AAA92E1D9EBA0045A2C0 /* HomeView.swift */,
+				3D41AA812E1D9E290045A2C0 /* Assets.xcassets */,
+				3D41AA832E1D9E290045A2C0 /* Preview Content */,
+			);
+			path = eVilla_cornic;
+			sourceTree = "<group>";
+		};
+		3D41AA832E1D9E290045A2C0 /* Preview Content */ = {
+			isa = PBXGroup;
+			children = (
+				3D41AA842E1D9E290045A2C0 /* Preview Assets.xcassets */,
+			);
+			path = "Preview Content";
+			sourceTree = "<group>";
+		};
+		3D41AA8D2E1D9E290045A2C0 /* eVilla_cornicTests */ = {
+			isa = PBXGroup;
+			children = (
+				3D41AA8E2E1D9E290045A2C0 /* eVilla_cornicTests.swift */,
+			);
+			path = eVilla_cornicTests;
+			sourceTree = "<group>";
+		};
+		3D41AA972E1D9E290045A2C0 /* eVilla_cornicUITests */ = {
+			isa = PBXGroup;
+			children = (
+				3D41AA982E1D9E290045A2C0 /* eVilla_cornicUITests.swift */,
+				3D41AA9A2E1D9E290045A2C0 /* eVilla_cornicUITestsLaunchTests.swift */,
+			);
+			path = eVilla_cornicUITests;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		3D41AA792E1D9E270045A2C0 /* eVilla_cornic */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 3D41AA9E2E1D9E290045A2C0 /* Build configuration list for PBXNativeTarget "eVilla_cornic" */;
+			buildPhases = (
+				3D41AA762E1D9E270045A2C0 /* Sources */,
+				3D41AA772E1D9E270045A2C0 /* Frameworks */,
+				3D41AA782E1D9E270045A2C0 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = eVilla_cornic;
+			productName = eVilla_cornic;
+			productReference = 3D41AA7A2E1D9E270045A2C0 /* eVilla_cornic.app */;
+			productType = "com.apple.product-type.application";
+		};
+		3D41AA892E1D9E290045A2C0 /* eVilla_cornicTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 3D41AAA12E1D9E290045A2C0 /* Build configuration list for PBXNativeTarget "eVilla_cornicTests" */;
+			buildPhases = (
+				3D41AA862E1D9E290045A2C0 /* Sources */,
+				3D41AA872E1D9E290045A2C0 /* Frameworks */,
+				3D41AA882E1D9E290045A2C0 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				3D41AA8C2E1D9E290045A2C0 /* PBXTargetDependency */,
+			);
+			name = eVilla_cornicTests;
+			productName = eVilla_cornicTests;
+			productReference = 3D41AA8A2E1D9E290045A2C0 /* eVilla_cornicTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		3D41AA932E1D9E290045A2C0 /* eVilla_cornicUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 3D41AAA42E1D9E290045A2C0 /* Build configuration list for PBXNativeTarget "eVilla_cornicUITests" */;
+			buildPhases = (
+				3D41AA902E1D9E290045A2C0 /* Sources */,
+				3D41AA912E1D9E290045A2C0 /* Frameworks */,
+				3D41AA922E1D9E290045A2C0 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				3D41AA962E1D9E290045A2C0 /* PBXTargetDependency */,
+			);
+			name = eVilla_cornicUITests;
+			productName = eVilla_cornicUITests;
+			productReference = 3D41AA942E1D9E290045A2C0 /* eVilla_cornicUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		3D41AA722E1D9E270045A2C0 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1540;
+				LastUpgradeCheck = 1540;
+				TargetAttributes = {
+					3D41AA792E1D9E270045A2C0 = {
+						CreatedOnToolsVersion = 15.4;
+					};
+					3D41AA892E1D9E290045A2C0 = {
+						CreatedOnToolsVersion = 15.4;
+						TestTargetID = 3D41AA792E1D9E270045A2C0;
+					};
+					3D41AA932E1D9E290045A2C0 = {
+						CreatedOnToolsVersion = 15.4;
+						TestTargetID = 3D41AA792E1D9E270045A2C0;
+					};
+				};
+			};
+			buildConfigurationList = 3D41AA752E1D9E270045A2C0 /* Build configuration list for PBXProject "eVilla_cornic" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 3D41AA712E1D9E270045A2C0;
+			productRefGroup = 3D41AA7B2E1D9E270045A2C0 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				3D41AA792E1D9E270045A2C0 /* eVilla_cornic */,
+				3D41AA892E1D9E290045A2C0 /* eVilla_cornicTests */,
+				3D41AA932E1D9E290045A2C0 /* eVilla_cornicUITests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		3D41AA782E1D9E270045A2C0 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				3D41AA852E1D9E290045A2C0 /* Preview Assets.xcassets in Resources */,
+				3D41AA822E1D9E290045A2C0 /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		3D41AA882E1D9E290045A2C0 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		3D41AA922E1D9E290045A2C0 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		3D41AA762E1D9E270045A2C0 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				3D41AAAA2E1D9EBA0045A2C0 /* HomeView.swift in Sources */,
+				3D41AAA82E1D9E980045A2C0 /* WelcomeView.swift in Sources */,
+				3D41AA7E2E1D9E270045A2C0 /* eVilla_cornicApp.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		3D41AA862E1D9E290045A2C0 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				3D41AA8F2E1D9E290045A2C0 /* eVilla_cornicTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		3D41AA902E1D9E290045A2C0 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				3D41AA992E1D9E290045A2C0 /* eVilla_cornicUITests.swift in Sources */,
+				3D41AA9B2E1D9E290045A2C0 /* eVilla_cornicUITestsLaunchTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		3D41AA8C2E1D9E290045A2C0 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 3D41AA792E1D9E270045A2C0 /* eVilla_cornic */;
+			targetProxy = 3D41AA8B2E1D9E290045A2C0 /* PBXContainerItemProxy */;
+		};
+		3D41AA962E1D9E290045A2C0 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 3D41AA792E1D9E270045A2C0 /* eVilla_cornic */;
+			targetProxy = 3D41AA952E1D9E290045A2C0 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		3D41AA9C2E1D9E290045A2C0 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.5;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		3D41AA9D2E1D9E290045A2C0 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.5;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		3D41AA9F2E1D9E290045A2C0 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_ASSET_PATHS = "\"eVilla_cornic/Preview Content\"";
+				DEVELOPMENT_TEAM = 428PKUG964;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "cornic-IT.eVilla-cornic";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		3D41AAA02E1D9E290045A2C0 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_ASSET_PATHS = "\"eVilla_cornic/Preview Content\"";
+				DEVELOPMENT_TEAM = 428PKUG964;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "cornic-IT.eVilla-cornic";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		3D41AAA22E1D9E290045A2C0 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 428PKUG964;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.5;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "cornic-IT.eVilla-cornicTests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/eVilla_cornic.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/eVilla_cornic";
+			};
+			name = Debug;
+		};
+		3D41AAA32E1D9E290045A2C0 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 428PKUG964;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.5;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "cornic-IT.eVilla-cornicTests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/eVilla_cornic.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/eVilla_cornic";
+			};
+			name = Release;
+		};
+		3D41AAA52E1D9E290045A2C0 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 428PKUG964;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "cornic-IT.eVilla-cornicUITests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = eVilla_cornic;
+			};
+			name = Debug;
+		};
+		3D41AAA62E1D9E290045A2C0 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 428PKUG964;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "cornic-IT.eVilla-cornicUITests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = eVilla_cornic;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		3D41AA752E1D9E270045A2C0 /* Build configuration list for PBXProject "eVilla_cornic" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				3D41AA9C2E1D9E290045A2C0 /* Debug */,
+				3D41AA9D2E1D9E290045A2C0 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		3D41AA9E2E1D9E290045A2C0 /* Build configuration list for PBXNativeTarget "eVilla_cornic" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				3D41AA9F2E1D9E290045A2C0 /* Debug */,
+				3D41AAA02E1D9E290045A2C0 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		3D41AAA12E1D9E290045A2C0 /* Build configuration list for PBXNativeTarget "eVilla_cornicTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				3D41AAA22E1D9E290045A2C0 /* Debug */,
+				3D41AAA32E1D9E290045A2C0 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		3D41AAA42E1D9E290045A2C0 /* Build configuration list for PBXNativeTarget "eVilla_cornicUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				3D41AAA52E1D9E290045A2C0 /* Debug */,
+				3D41AAA62E1D9E290045A2C0 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 3D41AA722E1D9E270045A2C0 /* Project object */;
+}
